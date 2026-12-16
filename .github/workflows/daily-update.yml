@@ -1,0 +1,37 @@
+name: Daily Profile Update
+
+on:
+  schedule:
+    # Runs daily at 00:05 UTC+7 (17:05 UTC)
+    - cron: "5 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/contribution-snake.svg?palette=github-dark&color_snake=%23f6c46a&color_dots=%23161b22,%231c3538,%232b6b68,%23e85d75,%23f6c46a
+
+      - name: Update daily lunar phase
+        run: python3 .github/scripts/update-lunar.py
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-snake.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily sync: lunar phase and contribution snake"
+            git push
+          fi

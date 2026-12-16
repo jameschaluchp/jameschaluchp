@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 62" width="800" height="62" role="img" aria-label="animated napping ascii cat">
+  <defs>
+    <linearGradient id="catGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f6c46a" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#f6c46a" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#e85d75" stop-opacity="0.52"/>
+      <stop offset="78%" stop-color="#7dd3c8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#7dd3c8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style><![CDATA[
+    @keyframes catBreathe { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1.5px); } }
+    @keyframes zFloat1 { 0% { transform: translate(0px, 4px); opacity: 0; } 35% { opacity: 0.95; } 100% { transform: translate(8px, -12px); opacity: 0; } }
+    @keyframes zFloat2 { 0% { transform: translate(0px, 4px); opacity: 0; } 40% { opacity: 0.9; } 100% { transform: translate(11px, -15px); opacity: 0; } }
+    @keyframes twk { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .cat { animation: catBreathe 2.8s ease-in-out infinite; }
+    .z1  { animation: zFloat1 2.8s ease-out infinite; }
+    .z2  { animation: zFloat2 2.8s ease-out infinite 0.9s; }
+    .z3  { animation: zFloat1 2.8s ease-out infinite 1.8s; }
+    .st1 { animation: twk 2.4s ease-in-out infinite; }
+    .st2 { animation: twk 3.1s ease-in-out infinite 1.1s; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Microsoft YaHei', Consolas, monospace; font-size: 11.5px; }
+  ]]></style>
+  <rect x="40" y="54" width="720" height="1" rx="0.5" fill="url(#catGrad)"/>
+  <text class="st1 mono" x="96"  y="22" fill="#f6c46a">✦</text>
+  <text class="st2 mono" x="152" y="34" fill="#7dd3c8">·</text>
+  <text class="st2 mono" x="646" y="20" fill="#e85d75">✧</text>
+  <text class="st1 mono" x="700" y="32" fill="#fde68a">✦</text>
+  <g class="cat" fill="#f3eee6">
+    <text class="mono" x="255" y="24" xml:space="preserve">  |\      _,,,---,,_</text>
+    <text class="mono" x="255" y="37" xml:space="preserve">  /,`.-'`'    -.  ;-;;,_</text>
+    <text class="mono" x="255" y="50" xml:space="preserve"> |,4-  ) )-,_..;\ (  `'-'</text>
+  </g>
+  <text class="z1 mono" x="249" y="26" fill="#f6c46a" font-size="10">z</text>
+  <text class="z2 mono" x="241" y="19" fill="#e85d75" font-size="12">Z</text>
+  <text class="z3 mono" x="231" y="14" fill="#7dd3c8" font-size="10">z</text>
+  <text class="mono" x="486" y="39" fill="#8b949e">祝你今天抽到好签 · 万事顺意</text>
+</svg>

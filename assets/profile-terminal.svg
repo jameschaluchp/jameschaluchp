@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 358" width="800" height="358" role="img" aria-label="星穹终端">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e17"/>
+      <stop offset="55%" stop-color="#111522"/>
+      <stop offset="100%" stop-color="#171b29"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6c46a" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#e85d75" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7dd3c8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="xyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fce7d2"/>
+      <stop offset="50%" stop-color="#ef7a85"/>
+      <stop offset="100%" stop-color="#f6c46a"/>
+    </linearGradient>
+    <linearGradient id="coGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="52%" stop-color="#f6c46a"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f07a8a"/>
+      <stop offset="100%" stop-color="#7dd3c8"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes floatSoft { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+    @keyframes showA { 0%, 44% { opacity: 1; } 50%, 94% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes showB { 0%, 44% { opacity: 0; } 50%, 94% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes spark1 { 0%, 100% { opacity: 0.22; } 50% { opacity: 1; } }
+    @keyframes spark2 { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.16; } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes barWave { 0%, 100% { width: 82px; } 50% { width: 118px; } }
+
+    .ascii-wrap { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; font-size: 12.6px; animation: floatSoft 4.6s ease-in-out infinite; }
+    .layer-xy   { fill: url(#xyGrad); animation: showA 12s ease-in-out infinite; }
+    .layer-co   { fill: url(#coGrad); animation: showB 12s ease-in-out infinite; }
+    .sp1        { animation: spark1 2.4s ease-in-out infinite; }
+    .sp2        { animation: spark2 3.1s ease-in-out infinite; }
+    .dot-live   { animation: pulseDot 1.8s ease-in-out infinite; }
+    .cursor     { animation: blinkCursor 1.05s steps(1) infinite; }
+    .meter      { animation: barWave 3.2s ease-in-out infinite; }
+
+    .k   { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif; font-size: 12.4px; font-weight: 600; fill: #f28b9c; }
+    .v   { font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', Consolas, sans-serif; font-size: 12.4px; fill: #ebe3d7; }
+    .dim { font-family: 'Microsoft YaHei', 'PingFang SC', Consolas, sans-serif; font-size: 11.2px; fill: #8b95a5; }
+    .seal { font-family: 'SimSun', 'Songti SC', 'Microsoft YaHei', serif; font-size: 10.5px; font-weight: 700; fill: #f28b9c; }
+  ]]></style>
+
+  <!-- Outer Guofeng Frame -->
+  <rect x="2" y="2" width="796" height="354" rx="10" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.3"/>
+  <rect x="7" y="7" width="786" height="344" rx="7" fill="none" stroke="#f6c46a" stroke-opacity="0.14" stroke-width="0.9"/>
+
+  <!-- Traditional Chinese Corner Fretwork (回纹) -->
+  <g fill="none" stroke="#f6c46a" stroke-width="1.4" opacity="0.65">
+    <path d="M12,26 L12,12 L26,12 M17,22 L17,17 L22,17"/>
+    <path d="M774,12 L788,12 L788,26 M778,17 L783,17 L783,22"/>
+    <path d="M12,332 L12,346 L26,346 M17,336 L17,341 L22,341"/>
+    <path d="M774,346 L788,346 L788,332 M778,341 L783,341 L783,336"/>
+  </g>
+
+  <line x1="20" y1="39" x2="780" y2="39" stroke="#f6c46a" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Mini Chinese Crimson Seal Stamp (游 = Roam) -->
+  <rect x="28" y="13" width="19" height="19" rx="2.5" fill="#b91c1c" fill-opacity="0.24" stroke="#e85d75" stroke-width="1.1"/>
+  <text x="37.5" y="26.5" text-anchor="middle" class="seal">游</text>
+  <text x="56" y="26.5" class="dim" fill="#d8cfc2">星穹终端 · ~/无界</text>
+
+  <!-- Live Online Jade Badge -->
+  <circle class="dot-live" cx="722" cy="22" r="3.6" fill="#7dd3c8"/>
+  <text x="733" y="26" class="dim" fill="#7dd3c8">在线</text>
+
+  <text class="sp1" x="24"  y="74"  font-family="monospace" font-size="13" fill="#e85d75">✦</text>
+  <text class="sp2" x="296" y="66"  font-family="monospace" font-size="12" fill="#fde68a">✧</text>
+  <text class="sp2" x="22"  y="216" font-family="monospace" font-size="11" fill="#7dd3c8">✧</text>
+  <text class="sp1" x="298" y="276" font-family="monospace" font-size="12" fill="#f6c46a">✦</text>
+
+  <g class="ascii-wrap">
+    <g class="layer-xy">
+    <text x="40" y="62.0" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⢀⡤⠒⠀⠀⠀⠀⠀⠀⠀⢀⣂⡐⠲⢤⡀⢀⢲⢰⣶⡄⣦⡆⡆</text>
+    <text x="40" y="76.7" xml:space="preserve">⠀⠀⠀⠀⠀⠀⣠⠖⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠤⣍⠪⠀⡙⠦⡘⠘⠲⠀⣯⠁⡇</text>
+    <text x="40" y="91.4" xml:space="preserve">⠀⠀⠀⣀⡤⠞⠁⡂⢀⡀⠀⠀⣤⢤⡀⣶⢀⢀⡀⢦⡈⠀⢁⡈⠀⠦⠈⠀⡀⠁⠼⡁</text>
+    <text x="40" y="106.1" xml:space="preserve">⠀⠀⠀⠀⠰⠁⣼⣋⣹⠀⣸⠀⡧⠾⠇⢻⠘⠀⡇⠀⢻⣳⡀⢿⠲⡆⠀⠀⣀⠂⡐⠀</text>
+    <text x="40" y="120.8" xml:space="preserve">⠀⠀⠈⢀⢃⠞⠁⠀⠘⠀⡹⠀⢠⡀⡆⠀⠀⡀⠇⣇⢸⡈⠣⢸⠢⢿⡀⠚⡁⡆⢣⡀</text>
+    <text x="40" y="135.5" xml:space="preserve">⠀⠀⠀⠘⠘⢸⠀⠀⠸⢰⢡⡆⣆⢧⠸⡄⡆⢳⠀⠹⣆⢣⡀⠀⠀⠘⡇⠈⠁⣅⠀⠅</text>
+    <text x="40" y="150.2" xml:space="preserve">⠠⠀⠀⠀⠀⢸⠀⠀⡧⢀⣼⣆⠰⡌⠂⢌⢂⠸⣦⣐⣜⡢⠹⢰⠀⡄⡇⢀⠀⡗⠀⠀</text>
+    <text x="40" y="164.9" xml:space="preserve">⠈⠁⠀⠀⢀⠘⡆⡄⡇⡜⡩⡄⠦⢙⡦⣌⢦⣄⣉⢡⢰⢅⢲⡸⢀⠇⣧⠀⠀⣇⡅⠄</text>
+    <text x="40" y="179.6" xml:space="preserve">⠐⠓⠘⠀⠈⠀⢳⡇⢸⢠⣇⠣⠔⡺⠀⠀⠀⠀⢻⡸⠴⣸⡤⡇⡸⠀⢸⡀⢸⠇⡇⠀</text>
+    <text x="40" y="194.3" xml:space="preserve">⠐⠠⢅⡀⢤⠀⠀⢳⡰⣀⢿⠤⠬⠁⠀⠀⠀⠀⠀⠩⢴⡞⣠⠀⡇⢸⡆⢧⢸⢸⡇⠀</text>
+    <text x="40" y="209.0" xml:space="preserve">⠈⠀⠈⡠⢰⠀⢰⡀⠁⠸⣖⠁⠀⠀⠀⠈⠀⠀⠀⠀⠡⢺⠛⢠⠇⢸⠁⢸⠸⢠⡇⠀</text>
+    <text x="40" y="223.7" xml:space="preserve">⢠⠂⡃⡼⠈⠀⠘⡇⠀⠀⠨⣅⠀⠀⠀⠀⠄⠀⠀⠀⣠⠏⠀⡎⡄⣸⠀⢸⠘⢸⠇⠀</text>
+    <text x="40" y="238.4" xml:space="preserve">⠐⠂⠴⠂⡆⢸⠀⢷⠀⡴⢚⠊⠓⠦⣄⡀⢀⣠⡴⠋⠱⠆⡸⢀⡇⡇⠀⢸⠄⢸⠀⠀</text>
+    <text x="40" y="253.1" xml:space="preserve">⠐⠫⠽⠀⠀⢸⠀⠘⣇⢹⢀⣤⣈⠓⠂⠭⠭⣠⠇⢀⡴⢃⡁⢸⣹⠁⠀⢸⠀⢀⠼⠄</text>
+    <text x="40" y="267.8" xml:space="preserve">⠀⢀⡇⠀⠀⢸⡆⢣⠘⢆⢸⡇⠈⠉⠉⠛⢲⡘⠀⢼⠡⠋⡿⠘⡃⠀⠀⢸⡇⠐⠀⡁</text>
+    <text x="40" y="282.5" xml:space="preserve">⠈⣹⠀⠀⠀⠀⡇⣤⠸⡀⢀⡙⠦⣀⠀⠀⠀⣇⢀⢸⡠⢢⠇⣰⢻⡀⠀⡘⡄⢂⡼⠁</text>
+    <text x="40" y="297.2" xml:space="preserve">⠰⣉⠀⠀⠀⢀⡀⢨⣀⠴⡋⠉⠒⠀⡐⠒⠀⠻⠀⠘⣵⢋⡜⢹⠈⡇⠀⢃⡠⠞⢅⠀</text>
+    <text x="40" y="311.9" xml:space="preserve">⠀⣰⠠⡇⣴⠋⠙⠢⡙⢆⠢⠀⡀⠀⠀⠀⠀⢱⢳⠀⣇⠀⠀⠀⠀⣧⢠⠞⠀⠀⠀⠀</text>
+    <text x="40" y="326.6" xml:space="preserve">⠸⠸⠄⠀⠋⠁⠀⠀⠈⠁⠀⠐⠈⠀⠀⠀⠀⠘⠄⠄⠿⠀⠀⠀⠃⠜⠆⠁⠀⠀⠀⠀</text>
+    </g>
+    <g class="layer-co">
+    <text x="40" y="62.0" xml:space="preserve">⠀⢀⡴⡢⢠⠂⠀⠀⢀⡆⢀⡶⠀⠀⠀⠀⠐⢄⢀⠠⠀⠀⢀⠢⡀⠀⠀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="76.7" xml:space="preserve">⢠⢎⠔⠁⢁⡔⢠⠀⢸⠀⡾⠁⠀⠀⠀⠀⠀⠈⣏⠀⠁⠀⠀⢣⠘⡄⠀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="91.4" xml:space="preserve">⢈⠎⠀⠀⢸⠀⡏⠀⢸⠀⡇⡀⠀⠀⢠⣖⣦⡀⠸⣴⠠⡐⡄⠀⡇⡇⠀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="106.1" xml:space="preserve">⢸⠀⡄⡀⡌⠘⢠⠀⣧⡁⢁⠁⠀⠀⣬⠤⠤⢴⠀⡿⠀⡇⢳⡀⠄⢣⠀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="120.8" xml:space="preserve">⠘⣆⠀⡇⠡⠐⡘⡆⢇⣳⣄⠣⠀⠀⢿⠐⣩⣭⢀⡅⡐⣧⠀⠙⢼⡌⠀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="135.5" xml:space="preserve">⠀⢸⠀⡇⠀⢷⠘⠞⢩⣤⣖⣆⠀⠀⠸⡖⢋⠕⠋⠈⡓⢘⠳⣤⣀⡉⠀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="150.2" xml:space="preserve">⠀⡎⡇⢻⣀⡿⢰⠯⠗⠒⠳⠘⡇⠘⢰⠗⢢⠜⡃⢠⠈⡆⡀⢷⠸⢰⡀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="164.9" xml:space="preserve">⠘⠀⢹⡀⡾⢡⡟⢠⠛⡁⢡⢸⠴⠰⢫⠤⡀⠣⣙⣋⣘⢁⠇⣰⠀⢸⠃⠀⠀⠀⠀⠀</text>
+    <text x="40" y="179.6" xml:space="preserve">⢸⠀⢎⢬⢰⠈⣦⡈⠦⢙⣋⠜⠀⠀⢸⡀⢸⠀⠀⠀⣨⠍⣸⠍⡴⠏⠀⠀⠀⠀⠁⠀</text>
+    <text x="40" y="194.3" xml:space="preserve">⠘⣆⡀⠢⣎⢣⡘⠦⣀⠉⠀⠀⠀⠀⢈⠃⠙⠀⠀⠈⠤⠄⡆⡜⢀⣤⠠⠀⠀⢀⡀⠄</text>
+    <text x="40" y="209.0" xml:space="preserve">⠀⡧⢍⣃⢹⠀⠙⠑⢒⡂⠀⠀⠀⠠⠤⠀⣐⣈⠀⠀⠀⡰⢡⠶⡘⢟⠄⠀⠀⠀⠙⡆</text>
+    <text x="40" y="223.7" xml:space="preserve">⠘⠁⡄⢇⢰⠉⠉⡧⠈⠣⣄⠀⠀⠀⠈⠭⠥⠀⠀⣠⠞⡁⣸⠈⡆⠀⠳⣄⠀⠀⠀⠂</text>
+    <text x="40" y="238.4" xml:space="preserve">⢠⢂⣸⢠⠃⠀⠀⣷⠀⠀⠈⠙⠒⠦⢤⣄⣀⡴⠋⢰⠀⠃⢿⠀⣿⠀⠀⠀⡏⠢⠀⠀</text>
+    <text x="40" y="253.1" xml:space="preserve">⠀⡼⢡⠞⡅⠀⠀⡿⠀⠀⠀⠀⠃⢡⣀⣀⡀⡀⠄⢊⠀⠂⠘⣆⠹⡄⢀⢠⢻⠀⠀⠀</text>
+    <text x="40" y="267.8" xml:space="preserve">⠸⢱⢣⢰⠁⠀⢠⠇⠀⠀⠀⡄⠐⠂⠀⠀⡈⡔⠈⠀⠀⠀⡰⠨⠁⢉⢸⡞⠀⠀⠀⠀</text>
+    <text x="40" y="282.5" xml:space="preserve">⢀⢸⡇⠸⡄⠀⣾⠀⠀⠀⠀⡡⡀⠀⠀⠀⢀⣁⠀⣀⠔⠋⠀⡀⣴⠟⠉⠀⠈⠁⠀⠀</text>
+    <text x="40" y="297.2" xml:space="preserve">⠠⠒⠓⠄⣙⠢⢹⢀⠂⢠⣤⠶⠖⢲⣶⡄⢸⠋⠃⠓⠒⠒⣉⣁⡙⢰⠒⠚⠋⠉⠉⠁</text>
+    <text x="40" y="311.9" xml:space="preserve">⠀⡴⣚⠭⠒⠛⠠⡓⠙⠦⠠⠉⠉⡡⢀⡴⢠⢴⣮⡙⠻⠭⣉⡂⠍⡉⠀⠀⠀⠀⠀⠀</text>
+    <text x="40" y="326.6" xml:space="preserve">⠨⠋⠥⠊⠁⠀⠀⠀⠀⠁⠤⠄⠨⠒⠡⠔⠢⠬⠂⠽⠄⠐⠀⠉⠓⠦⠅⠢⠀⠀⠀⠀</text>
+    </g>
+  </g>
+
+  <line x1="336" y1="54" x2="336" y2="328" stroke="#f6c46a" stroke-opacity="0.2" stroke-dasharray="3 4"/>
+
+  <!-- Right Pane: Playful, Witty, Understated Chinese Specs -->
+  <text x="364" y="74" font-family="'Microsoft YaHei', 'Cascadia Code', Consolas, sans-serif" font-size="15.5" font-weight="700" fill="url(#headGrad)">james@无界</text>
+  <text x="468" y="74" class="dim" fill="#f6c46a">✦ 随心漫游</text>
+  <line x1="364" y1="86" x2="762" y2="86" stroke="url(#headGrad)" stroke-opacity="0.48" stroke-width="1.1"/>
+
+  <text x="364" y="112" class="k">坐标</text><text x="424" y="112" class="v">三维空间 · 信号飘忽</text>
+  <text x="364" y="135" class="k">主线</text><text x="424" y="135" class="v">暂时搁置，先逛地图</text>
+  <text x="364" y="158" class="k">线程</text><text x="424" y="158" class="v">后台挂着 42 个奇思妙想</text>
+  <text x="364" y="181" class="k">运气</text><text x="424" y="181" class="v">骰子永远滚在边缘</text>
+  <text x="364" y="204" class="k">偏好</text><text x="424" y="204" class="v">比起标准答案，更爱意外发现</text>
+
+  <text x="364" y="227" class="k">频率</text>
+  <rect x="424" y="217" width="128" height="11" rx="5.5" fill="#1b2234" stroke="#f6c46a" stroke-opacity="0.32" stroke-width="0.9"/>
+  <rect class="meter" x="426" y="219" width="96" height="7" rx="3.5" fill="url(#headGrad)"/>
+  <text x="562" y="227" class="dim">灵感漫溢</text>
+
+  <text x="364" y="250" class="k">原则</text><text x="424" y="250" class="v">先动手试试，结果交给明天</text>
+
+  <!-- Palette Swatches -->
+  <rect x="364" y="270" width="22" height="12" rx="3" fill="#e85d75"/>
+  <rect x="392" y="270" width="22" height="12" rx="3" fill="#f6c46a"/>
+  <rect x="420" y="270" width="22" height="12" rx="3" fill="#fde68a"/>
+  <rect x="448" y="270" width="22" height="12" rx="3" fill="#c4b5fd"/>
+  <rect x="476" y="270" width="22" height="12" rx="3" fill="#7dd3c8"/>
+  <rect x="504" y="270" width="22" height="12" rx="3" fill="#f3eee6"/>
+  <text x="540" y="280" class="dim">✦  无界漫游  ✦</text>
+
+  <!-- Command Prompt + Blinking Cursor -->
+  <rect x="364" y="298" width="398" height="30" rx="6" fill="#080b12" stroke="#f6c46a" stroke-opacity="0.26"/>
+  <text x="378" y="317" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#7dd3c8">❯</text>
+  <text x="394" y="317" font-family="'Microsoft YaHei', 'Cascadia Code', Consolas, sans-serif" font-size="12" fill="#f3eee6">./开启新支线 --无视攻略</text>
+  <rect class="cursor" x="550" y="306" width="7.5" height="14" rx="1.5" fill="#e85d75"/>
+</svg>

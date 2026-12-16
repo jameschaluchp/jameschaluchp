@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" width="88" height="31" shape-rendering="crispEdges" role="img" aria-label="拾光 顺手试试">
+  <rect x="0" y="0" width="88" height="31" fill="#0c1018"/>
+  <rect x="1" y="1" width="86" height="29" fill="#1b181f" stroke="#f6c46a" stroke-width="1"/>
+  <rect x="2" y="2" width="24" height="27" fill="#2d1c20"/>
+  <rect x="13" y="5"  width="2" height="2" fill="#f6c46a"/>
+  <rect x="10" y="7"  width="8" height="2" fill="#f6c46a"/>
+  <rect x="8"  y="9"  width="12" height="10" fill="#e85d75"/>
+  <rect x="11" y="10" width="6" height="8" fill="#fb923c"/>
+  <rect x="13" y="12" width="2" height="4" fill="#fde68a"/>
+  <rect x="10" y="19" width="8" height="2" fill="#f6c46a"/>
+  <rect x="13" y="21" width="2" height="4" fill="#e85d75"/>
+  <text x="56" y="13.5" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="8.5" font-weight="700" fill="#fef3c7">拾光</text>
+  <text x="56" y="24" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="7.5" font-weight="600" fill="#f6c46a">顺手试试</text>
+</svg>
