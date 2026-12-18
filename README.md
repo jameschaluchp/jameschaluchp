@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌓 <b>上弦月</b> · first quarter (61%) &nbsp;·&nbsp; 2026.12.18 &nbsp;·&nbsp; 某处的小灯正安静地亮着 (｡•̀ᴗ-)✧</sub>
+  <sub>🌔 <b>盈凸月</b> · waxing gibbous (71%) &nbsp;·&nbsp; 2026.12.19 &nbsp;·&nbsp; 比起标准答案，更爱意外发现 ( ˘ω˘ )</sub>
 </p>
 <!-- MOON:END -->
 
