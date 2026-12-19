@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌔 <b>盈凸月</b> · waxing gibbous (71%) &nbsp;·&nbsp; 2026.12.19 &nbsp;·&nbsp; 比起标准答案，更爱意外发现 ( ˘ω˘ )</sub>
+  <sub>🌔 <b>盈凸月</b> · waxing gibbous (80%) &nbsp;·&nbsp; 2026.12.20 &nbsp;·&nbsp; 先动手试试，结果交给明天 (*・ω・)ﾉ</sub>
 </p>
 <!-- MOON:END -->
 
