@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌔 <b>盈凸月</b> · waxing gibbous (80%) &nbsp;·&nbsp; 2026.12.20 &nbsp;·&nbsp; 先动手试试，结果交给明天 (*・ω・)ﾉ</sub>
+  <sub>🌔 <b>盈凸月</b> · waxing gibbous (88%) &nbsp;·&nbsp; 2026.12.21 &nbsp;·&nbsp; 今天适合点开一个奇怪的新坑 (´∀`)ノ</sub>
 </p>
 <!-- MOON:END -->
 
