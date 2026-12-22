@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌔 <b>盈凸月</b> · waxing gibbous (94%) &nbsp;·&nbsp; 2026.12.22 &nbsp;·&nbsp; 好奇心 > 一切计划 (・_・)✧</sub>
+  <sub>🌕 <b>望月</b> · full moon (98%) &nbsp;·&nbsp; 2026.12.23 &nbsp;·&nbsp; 主线可以等，好玩的不能等 (・_・)ノ</sub>
 </p>
 <!-- MOON:END -->
 
