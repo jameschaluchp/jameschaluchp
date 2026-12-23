@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌕 <b>望月</b> · full moon (98%) &nbsp;·&nbsp; 2026.12.23 &nbsp;·&nbsp; 主线可以等，好玩的不能等 (・_・)ノ</sub>
+  <sub>🌕 <b>望月</b> · full moon (100%) &nbsp;·&nbsp; 2026.12.24 &nbsp;·&nbsp; 灵感总在不该来的时候敲门 (・ω・)ﾉ</sub>
 </p>
 <!-- MOON:END -->
 
