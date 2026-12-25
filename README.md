@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌕 <b>望月</b> · full moon (99%) &nbsp;·&nbsp; 2026.12.25 &nbsp;·&nbsp; 某处的小灯正安静地亮着 (｡•̀ᴗ-)✧</sub>
+  <sub>🌕 <b>望月</b> · full moon (97%) &nbsp;·&nbsp; 2026.12.26 &nbsp;·&nbsp; 比起标准答案，更爱意外发现 ( ˘ω˘ )</sub>
 </p>
 <!-- MOON:END -->
 
