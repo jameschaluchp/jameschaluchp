@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌕 <b>望月</b> · full moon (97%) &nbsp;·&nbsp; 2026.12.26 &nbsp;·&nbsp; 比起标准答案，更爱意外发现 ( ˘ω˘ )</sub>
+  <sub>🌖 <b>亏凸月</b> · waning gibbous (92%) &nbsp;·&nbsp; 2026.12.27 &nbsp;·&nbsp; 先动手试试，结果交给明天 (*・ω・)ﾉ</sub>
 </p>
 <!-- MOON:END -->
 
