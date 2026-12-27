@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌖 <b>亏凸月</b> · waning gibbous (92%) &nbsp;·&nbsp; 2026.12.27 &nbsp;·&nbsp; 先动手试试，结果交给明天 (*・ω・)ﾉ</sub>
+  <sub>🌖 <b>亏凸月</b> · waning gibbous (85%) &nbsp;·&nbsp; 2026.12.28 &nbsp;·&nbsp; 今天适合点开一个奇怪的新坑 (´∀`)ノ</sub>
 </p>
 <!-- MOON:END -->
 
