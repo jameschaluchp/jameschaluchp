@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌖 <b>亏凸月</b> · waning gibbous (76%) &nbsp;·&nbsp; 2026.12.29 &nbsp;·&nbsp; 好奇心 > 一切计划 (・_・)✧</sub>
+  <sub>🌗 <b>下弦月</b> · last quarter (67%) &nbsp;·&nbsp; 2026.12.30 &nbsp;·&nbsp; 主线可以等，好玩的不能等 (・_・)ノ</sub>
 </p>
 <!-- MOON:END -->
 
