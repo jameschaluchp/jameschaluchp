@@ -4,7 +4,7 @@
 
 <!-- MOON:START -->
 <p align="center">
-  <sub>🌗 <b>下弦月</b> · last quarter (46%) &nbsp;·&nbsp; 2027.01.01 &nbsp;·&nbsp; 灵感总在不该来的时候敲门 (・ω・)ﾉ</sub>
+  <sub>🌗 <b>下弦月</b> · last quarter (36%) &nbsp;·&nbsp; 2027.01.02 &nbsp;·&nbsp; 某处的小灯正安静地亮着 (｡•̀ᴗ-)✧</sub>
 </p>
 <!-- MOON:END -->
 
